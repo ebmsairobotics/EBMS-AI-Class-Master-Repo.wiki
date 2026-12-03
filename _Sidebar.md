@@ -1,41 +1,50 @@
-<b>Pages</b>
+<h4>Pages</h4>
 <hr>
-<a href="Home"><b>Home</b></a>
+
+<p><b><a href="Home">Home</a></b></p>
 <hr>
+
 <details>
-  <summary><a href="Academics"><b>Academics</b></a></summary>
-  <blockquote>
-    <a href="Academics-Syllabus">Syllabus</a><br>
-    <a href="Academics-Grading">Grading</a>
-  </blockquote>
+  <summary><b><a href="Academics">Academics</a></b></summary>
+  <ul>
+    <li><a href="Academics-Syllabus">Syllabus</a></li>
+    <li><a href="Academics-Grading">Grading</a></li>
+  </ul>
 </details>
 <hr>
-<details>
-  <summary><a href="Classroom"><b>Classroom</b></a></summary>
-  <blockquote>
-    <a href="Classroom-3D-Printers">3D Printers</a><br>
-    <a href="Classroom-CNC-Mill">CNC Mill</a><br>
-    <a href="Classroom-Robots">Robotics Kits</a>
-  </blockquote>
+
+<details open>
+  <summary><b><a href="Classroom">Classroom</a></b></summary>
+  <ul>
+    <li><a href="Classroom-3D-Printers">3D Printers</a></li>
+    <li><a href="Classroom-CNC-Mill">CNC Mill</a></li>
+    <li><a href="Classroom-Robots">Robotics Kits</a></li>
+  </ul>
 </details>
 <hr>
+
 <details>
-  <summary><a href="IT"><b>IT</b></a></summary>
-  <blockquote>
-    <a href="IT-WiFi">WiFi & Network</a>
-  </blockquote>
+  <summary><b><a href="IT">IT</a></b></summary>
+  <ul>
+    <li><a href="IT-WiFi">WiFi &amp; Network</a></li>
+    <li><a href="IT-Software">Software Setup</a></li>
+  </ul>
 </details>
 <hr>
+
 <details>
-  <summary><a href="Niryo"><b>Niryo</b></a></summary>
-  <blockquote>
-    <a href="Niryo-Setup">Arm Setup</a>
-  </blockquote>
+  <summary><b><a href="Niryo">Niryo</a></b></summary>
+  <ul>
+    <li><a href="Niryo-Setup">Arm Setup</a></li>
+    <li><a href="Niryo-Programming">Programming</a></li>
+  </ul>
 </details>
 <hr>
+
 <details>
-  <summary><a href="Vex"><b>Vex</b></a></summary>
-  <blockquote>
-    <a href="Vex-Parts">Parts Inventory</a>
-  </blockquote>
+  <summary><b><a href="Vex">Vex</a></b></summary>
+  <ul>
+    <li><a href="Vex-Parts">Parts Inventory</a></li>
+    <li><a href="Vex-Code">VEXcode Guide</a></li>
+  </ul>
 </details>
