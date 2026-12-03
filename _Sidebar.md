@@ -1,44 +1,41 @@
-<h3>Pages</h3>
-
-<p><a href="Home">Home</a></p>
-
+<b>Pages</b>
+<hr>
+<a href="Home"><b>Home</b></a>
+<hr>
 <details>
-  <summary><a href="Academics">Academics</a></summary>
+  <summary><a href="Academics"><b>Academics</b></a></summary>
   <blockquote>
     <a href="Academics-Syllabus">Syllabus</a><br>
     <a href="Academics-Grading">Grading</a>
   </blockquote>
 </details>
-
-<details open>
-  <summary><a href="Classroom">Classroom</a></summary>
+<hr>
+<details>
+  <summary><a href="Classroom"><b>Classroom</b></a></summary>
   <blockquote>
     <a href="Classroom-3D-Printers">3D Printers</a><br>
     <a href="Classroom-CNC-Mill">CNC Mill</a><br>
     <a href="Classroom-Robots">Robotics Kits</a>
   </blockquote>
 </details>
-
+<hr>
 <details>
-  <summary><a href="IT">IT</a></summary>
+  <summary><a href="IT"><b>IT</b></a></summary>
   <blockquote>
-    <a href="IT-WiFi">WiFi & Network</a><br>
-    <a href="IT-Software">Software Setup</a>
+    <a href="IT-WiFi">WiFi & Network</a>
   </blockquote>
 </details>
-
+<hr>
 <details>
-  <summary><a href="Niryo">Niryo</a></summary>
+  <summary><a href="Niryo"><b>Niryo</b></a></summary>
   <blockquote>
-    <a href="Niryo-Setup">Arm Setup</a><br>
-    <a href="Niryo-Programming">Programming</a>
+    <a href="Niryo-Setup">Arm Setup</a>
   </blockquote>
 </details>
-
+<hr>
 <details>
-  <summary><a href="Vex">Vex</a></summary>
+  <summary><a href="Vex"><b>Vex</b></a></summary>
   <blockquote>
-    <a href="Vex-Parts">Parts Inventory</a><br>
-    <a href="Vex-Code">VEXcode Guide</a>
+    <a href="Vex-Parts">Parts Inventory</a>
   </blockquote>
 </details>
