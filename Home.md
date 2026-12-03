@@ -1,1 +1,1 @@
-Welcome to the EBMS-AI-Class-Master-Repo wiki!
+Welcome to the EBMS AI & Robotics wiki!
