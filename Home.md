@@ -1,1 +1,1 @@
-Welcome to the EBMS AI & Robotics wiki!
+Welcome to the EBMS AI & Robotics class wiki!
